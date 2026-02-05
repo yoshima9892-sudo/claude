@@ -20,3 +20,21 @@ export type TimerState = {
   currentLogId: string | null;
   pauseStartTime: string | null;
 };
+
+// ニュース関連の型定義
+export type NewsArticle = {
+  id: string;
+  title: string;
+  description: string;
+  url: string;
+  source: string;
+  editor: string | null;
+  publishedAt: string;
+  imageUrl: string | null;
+};
+
+export type NewsSource = {
+  name: string;
+  url: string;
+  type: 'rss' | 'scrape';
+};

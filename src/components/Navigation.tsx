@@ -7,6 +7,7 @@ const navItems = [
   { href: '/', label: 'タイマー' },
   { href: '/projects', label: 'プロジェクト' },
   { href: '/report', label: 'レポート' },
+  { href: '/news', label: '建築ニュース' },
 ];
 
 export function Navigation() {
